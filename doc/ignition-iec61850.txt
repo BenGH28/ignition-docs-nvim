@@ -53,7 +53,7 @@ system.iec61850.getControlParams() *ignition-system.iec61850.getControlParams*
   contained in the configured IEC 61850 device.
 
   Syntax: >
-    system.iec81650.getControlParams(deviceName)
+    system.iec61850.getControlParams(deviceName)
 <
 
   Parameters: ~

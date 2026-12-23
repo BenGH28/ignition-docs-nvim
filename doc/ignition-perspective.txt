@@ -5,6 +5,7 @@ SYSTEM.PERSPECTIVE                               *ignition-system.perspective*
   |ignition-system.perspective.alterDock|
   |ignition-system.perspective.alterLogging|
   |ignition-system.perspective.authenticationChallenge|
+  |ignition-system.perspective.closeAllPopups|
   |ignition-system.perspective.closeDock|
   |ignition-system.perspective.closePage|
   |ignition-system.perspective.closePopup|
@@ -200,6 +201,36 @@ system.perspective.authenticationChallenge() *ignition-system.perspective.authen
   Example: >
     # Opens an authentication challenge in a new tab that will time out in three minutes.
     system.perspective.authenticationChallenge(idp = "administrators", timeout = 3, payload = {"isAction":"true"}, framing = "new")
+<
+
+------------------------------------------------------------------------------
+system.perspective.closeAllPopups() *ignition-system.perspective.closeAllPopups*
+
+  Closes all open popups on the page with the given pageId, or on all pages
+  in the Session with the given sessionId if no pageId is provided. If
+  neither a pageId nor a sessionId is provided, all open popups on every page
+  in the current Session are closed.
+
+  Syntax: >
+    system.perspective.closeAllPopups([sessionId], [pageId])
+<
+
+  Parameters: ~
+    {sessionId}  (String)  Identifier of the Session to target. If omitted,
+                           the current Session will be used automatically.
+                           [Optional]
+    {pageId}     (String)  Identifier of the page to target. If omitted, the
+                           current page will be used automatically.
+                           [Optional]
+
+  Returns: ~
+    Nothing
+
+  Scope: Gateway, Perspective Session
+
+  Example: >
+    # Closes all open popup pages.
+    system.perspective.closeAllPopups()
 <
 
 ------------------------------------------------------------------------------

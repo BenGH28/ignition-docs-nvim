@@ -274,6 +274,7 @@ ignition-system.perspective	ignition-perspective.txt	/*ignition-system.perspecti
 ignition-system.perspective.alterDock	ignition-perspective.txt	/*ignition-system.perspective.alterDock*
 ignition-system.perspective.alterLogging	ignition-perspective.txt	/*ignition-system.perspective.alterLogging*
 ignition-system.perspective.authenticationChallenge	ignition-perspective.txt	/*ignition-system.perspective.authenticationChallenge*
+ignition-system.perspective.closeAllPopups	ignition-perspective.txt	/*ignition-system.perspective.closeAllPopups*
 ignition-system.perspective.closeDock	ignition-perspective.txt	/*ignition-system.perspective.closeDock*
 ignition-system.perspective.closePage	ignition-perspective.txt	/*ignition-system.perspective.closePage*
 ignition-system.perspective.closePopup	ignition-perspective.txt	/*ignition-system.perspective.closePopup*

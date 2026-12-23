@@ -376,8 +376,8 @@ system.serial.write()                           *ignition-system.serial.write*
   Parameters: ~
     {port}      (String)   The previously configured serial port to use.
     {toWrite}   (String)   The String to write.
-    {timeout}   (Integer)  A timeout, in milliseconds. Writes exceeding this
-                           period will . Defaults to 5000 [optional]
+    {timeout}   (Integer)  A timeout, in milliseconds. Default is 5000.
+                           [optional]
     {encoding}  (String)   Encoding to decode the string with, for example:
                            UTF-8. Default is the platform default character
                            set. [optional]

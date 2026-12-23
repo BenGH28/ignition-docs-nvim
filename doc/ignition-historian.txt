@@ -366,8 +366,7 @@ system.historian.queryRawPoints()   *ignition-system.historian.queryRawPoints*
                                       row: [path1_val, path2_val, ...,
                                       timestamp] (default) TALL : One value
                                       per row: [path, value, quality,
-                                      timestamp] CALCULATION : Calculated
-                                      result per path aggregate
+                                      timestamp]
     {returnSize}           (Integer)  The maximum number of results to
                                       return. This parameter is only
                                       supported for the Internal Historian
